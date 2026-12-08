@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: Assistant Professor at UTAR · Deep Learning for Biomedical Imaging & NLP
+subtitle: Assistant Professor at UTAR · Information Extraction, Big Data Analytics, AI, Machine Learning & Deep Learning
 
 profile:
   align: right
@@ -17,7 +17,7 @@ social: true # includes social icons at the bottom of the page
 
 <b>Dr. Mohd Hafizul Afifi bin Abdullah</b> is an Assistant Professor at Universiti Tunku Abdul Rahman (UTAR), Malaysia. He holds a Ph.D. in Information Technology from Universiti Teknologi PETRONAS, and an M.Sc. in Information Technology and a B.Sc. in Computer Science from Universiti Tun Hussein Onn Malaysia.
 
-Over nearly ten years in higher education, he has developed a robust pedagogical philosophy centred on hands-on, industry-aligned learning, integrating live virtual labs and continuous assessment. This bridges the gap between theoretical computer science and its practical application, and sustains high engagement among his students. His research focuses on deep learning for biomedical applications, particularly natural language processing for extracting information from biomedical text and medical image analysis.
+Over nearly ten years in higher education, he has developed a robust pedagogical philosophy centred on hands-on, industry-aligned learning, integrating live virtual labs and continuous assessment. This bridges the gap between theoretical computer science and its practical application, and sustains high engagement among his students. His research focuses on information extraction, big data analytics, artificial intelligence, machine learning, and deep learning.
 
 His track record includes publications in reputable Q1/Q2 journals, a keynote on generative AI (IICT’26), and a UTAR Research Fund grant on which he serves as Principal Investigator. He also reviews for international conferences and for journals such as Neural Networks and Knowledge-Based Systems.
 

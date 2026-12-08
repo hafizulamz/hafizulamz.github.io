@@ -2,7 +2,7 @@
 layout: page
 permalink: /publications/
 title: publications
-description: my research focuses on deep learning for biomedical applications, particularly natural language processing for biomedical text and medical image analysis.
+description: my research focuses on information extraction, big data analytics, artificial intelligence, machine learning, and deep learning.
 nav: true
 nav_order: 2
 bib_hide_date: true # entries already sit under year headings
