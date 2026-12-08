@@ -21,7 +21,7 @@ bib_hide_date: true # entries already sit under year headings
   <div class="col-6 col-sm mt-3 mt-md-0">
     <a hrefxx="" class="d-block h-100" style="text-decoration:none">
       <div class="card hoverable h-100"><div class="card-body">
-        <h2 class="card-title text-lowercase">199</h2>
+        <h2 class="card-title text-lowercase">202</h2>
         <p class="card-text">Scopus citations</p>
       </div></div>
     </a>
