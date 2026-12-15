@@ -171,7 +171,7 @@ horizontal: false
 
     <!-- Collapsible Header for UTP -->
     <a id="utp" class="accordion-toggle" data-toggle="collapse" href="#collapseUTP" role="button" aria-expanded="false" aria-controls="collapseUTP">
-      <h3 class="accordion-title">Universiti Teknologi PETRONAS <span class="accordion-meta">2021–2024</span></h3>
+      <h3 class="accordion-title">Universiti Teknologi PETRONAS <span class="accordion-meta">2021–2025</span></h3>
       <i class="fa-solid fa-chevron-down accordion-icon" aria-hidden="true"></i>
     </a>
 
@@ -365,6 +365,26 @@ horizontal: false
     </div>
 
   </div>
+
+  <h2 class="section-heading">awards and recognition</h2>
+  <ul>
+    <li>Letter of Congratulation for Teaching Excellence, Universiti Tunku Abdul Rahman (2025)</li>
+    <li>Best Tutor Award, Department of Computer and Information Sciences, Universiti Teknologi PETRONAS (2021)</li>
+  </ul>
+
+  <h2 class="section-heading">teaching resources</h2>
+  <ul>
+    <li>Co-author of <a href="https://press.utp.edu.my/Pages/BookDetails.aspx?bookid=68">Data Analytics Using Python</a> (UTP Press, 2023), a beginner-friendly textbook with lab exercises</li>
+  </ul>
+
+  <h2 class="section-heading">study tours</h2>
+  <ul>
+    <li>Universiti Teknologi Malaysia and the NUS School of Computing, Singapore (Nov 2025): <a href="https://www.facebook.com/story.php?story_fbid=1291383649458747&id=100057613713015">Facebook post</a></li>
+    <li>Prince of Songkla University, Thailand, and Universiti Utara Malaysia (Oct 2026): news in <a href="https://sites.google.com/psu.ac.th/sci-ir/news/21-october-2026_1?authuser=0">English</a> and <a href="https://www.sci.psu.ac.th/news/2026/10/visiting-from-utar-malaysia/">Thai</a></li>
+  </ul>
+
+  <h2 class="section-heading">academic advising</h2>
+  <p>As academic advisor to 35 Computer Science students I meet every advisee at least once per trimester, flag academic or wellbeing concerns early to the Head of Department and Head of Programme and refer students to counselling with their consent. Study-tips emails, a WhatsApp group and an online booking page make it easy for students to reach me.</p>
 
   <h2 class="section-heading">for students</h2>
   <p><a href="{{ '/utilities/utar-cgpa-calculator/' | relative_url }}">UTAR CGPA calculator</a>: estimate your trimester GPA and cumulative CGPA using the UTAR grading scale.</p>
