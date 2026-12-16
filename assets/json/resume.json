@@ -116,6 +116,12 @@
   ],
   "research_funding": [
     {
+      "title": "An AI Model for Deepfake Video and Audio Detection and Mitigation Using Multi-Based Access Control",
+      "org": "Co-Researcher · UTAR Research Fund (UTARRF/2026-C2/A01)",
+      "startDate": "2026-11-01",
+      "endDate": "2027-10-31"
+    },
+    {
       "title": "Forest Fire Risk Prediction Based on Historical Data Using Enhanced Feedforward Neural Networks for Early Warning and Disaster Management",
       "org": "Principal Investigator · UTAR Research Fund (UTARRF/2025-C2/M01)",
       "startDate": "2025-11-01",
