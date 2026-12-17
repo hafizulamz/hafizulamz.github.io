@@ -15,7 +15,7 @@ selected_papers: true # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
 ---
 
-<b>Dr. Mohd Hafizul Afifi bin Abdullah</b> is an Assistant Professor at Universiti Tunku Abdul Rahman (UTAR), Malaysia. He holds a Ph.D. in Information Technology from Universiti Teknologi PETRONAS, and an M.Sc. in Information Technology and a B.Sc. in Computer Science from Universiti Tun Hussein Onn Malaysia.
+<b>Dr. Mohd Hafizul Afifi bin Abdullah</b> is an Assistant Professor at Universiti Tunku Abdul Rahman (UTAR), Malaysia. He holds a Ph.D. in Information Technology from Universiti Teknologi PETRONAS, and an M.Info.Tech. and a B.Comp.Sc. from Universiti Tun Hussein Onn Malaysia.
 
 Over six years of university teaching, he has developed a robust pedagogical philosophy centred on hands-on, industry-aligned learning, integrating live virtual labs and continuous assessment. This bridges the gap between theoretical computer science and its practical application, and sustains high engagement among his students. His research focuses on information extraction, big data analytics, artificial intelligence, machine learning, and deep learning.
 
