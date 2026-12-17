@@ -50,8 +50,8 @@ horizontal: false
   <div class="col-6 col-sm mt-3 mt-md-0">
     <div class="card h-100">
       <div class="card-body">
-        <h2 class="card-title text-lowercase">10 yrs</h2>
-        <p class="card-text">teaching since 2016</p>
+        <h2 class="card-title text-lowercase">6 years</h2>
+        <p class="card-text">university teaching</p>
       </div>
     </div>
   </div>
